@@ -38,8 +38,8 @@ I'm documenting my journey, practising consistently, learning from mistakes and 
 I'm not where I want to be yet, but I'm committed to growing into the professional I aspire to become.
 
 ###  Let's Connect
-- **LinkedIn:** [Add your LinkedIn profile]
-- **Email:** [Add your professional email]
+- **LinkedIn:** www.linkedin.com/in/faith-ogbebor-
+- **Email:** faithogbebor2704@gmail.com
 - **Portfolio:** Coming soon!
 
 ---
